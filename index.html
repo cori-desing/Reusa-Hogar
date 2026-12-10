@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REUSA HOGAR | Plataforma Comunitaria Accesible</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Enlace rápido para navegación por teclado -->
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- Encabezado y Barra de Accesibilidad -->
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="brand">
+                <span class="logo-badge" aria-hidden="true">RH</span>
+                <div>
+                    <h1>REUSA HOGAR</h1>
+                    <p class="subtitle">Iniciativa Universitaria de Economía Circular</p>
+                </div>
+            </div>
+
+            <nav aria-label="Menú principal" class="main-nav">
+                <ul>
+                    <li><a href="#segmento-1">Rutas y Contacto</a></li>
+                    <li><a href="#segmento-2">Hogares y Catálogo</a></li>
+                    <li><a href="#segmento-3">Lectura Clara</a></li>
+                </ul>
+            </nav>
+
+            <!-- Controles funcionales de Accesibilidad -->
+            <div class="a11y-controls" role="region" aria-label="Herramientas de accesibilidad">
+                <button type="button" id="btn-font-size" class="btn-a11y" aria-pressed="false" title="Aumentar tamaño de letra">
+                    A+ <span class="sr-only">Agrandar texto</span>
+                </button>
+                <button type="button" id="btn-high-contrast" class="btn-a11y" aria-pressed="false" title="Activar modo alto contraste">
+                    Alto Contraste
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Notificación visual de respuesta (Toast) -->
+    <div id="feedback-toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <main id="contenido-principal" class="container">
+        <!-- Introducción Hero -->
+        <section class="hero-section" aria-labelledby="hero-title">
+            <h2 id="hero-title">Damos segunda vida a objetos del hogar de forma segura, rápida y para todos</h2>
+            <p>Conectamos a estudiantes, vecinos y familias para compartir, donar y reutilizar mobiliario y enseres sin complicaciones.</p>
+        </section>
+
+        <!-- =========================================================
+             SEGMENTO 1: PERSONAS CON GRAN DESPLAZAMIENTO
+             ========================================================= -->
+        <section id="segmento-1" class="segment-card" aria-labelledby="seg1-title">
+            <div class="segment-header">
+                <span class="badge">Segmento 1 • Movilidad Dinámica</span>
+                <h2 id="seg1-title">Rutas Clave y Comunicación Eficaz</h2>
+                <p>Diseñado para quienes se desplazan constantemente por la ciudad y necesitan ubicar puntos de entrega rápidos y canales directos de respuesta inmediata.</p>
+            </div>
+
+            <div class="grid-2">
+                <!-- Rutas Clave -->
+                <div class="info-box">
+                    <h3>Rutas y Puntos de Entrega Rápida</h3>
+                    <ul class="route-list">
+                        <li>
+                            <strong>Ruta Norte (Campus Central - Av. Universitaria):</strong>
+                            <span>Módulo Puerta 3 — Horario continuo 07:00 a 20:00 hrs. Acceso directo desde paradero troncal.</span>
+                        </li>
+                        <li>
+                            <strong>Ruta Centro (Estación Metropolitano / Tren):</strong>
+                            <span>Punto Aliado Centro Cultural — A 2 minutos a pie de la estación central.</span>
+                        </li>
+                        <li>
+                            <strong>Ruta Sur (Zona Residencial):</strong>
+                            <span>Acopio Vecinal Parque Principal — Sábados y domingos de 09:00 a 15:00 hrs.</span>
+                        </li>
+                    </ul>
+                    <button type="button" class="btn-primary action-btn" data-msg="Mapa de rutas clave descargado en formato ligero (PDF/Texto).">
+                        Descargar Guía de Rutas Rápidas
+                    </button>
+                </div>
+
+                <!-- Comunicación Eficaz y Accesible -->
+                <div class="info-box">
+                    <h3>Canales de Contacto Directo (1 Clic)</h3>
+                    <p>Sin formularios largos. Elige tu canal preferido con respuesta garantizada en menos de 15 minutos:</p>
+                    
+                    <div class="contact-actions">
+                        <button type="button" class="btn-outline action-btn" data-msg="Copiado: +51 999 888 777 (Línea directa y WhatsApp)">
+                            📞 Llamada / WhatsApp Directo: +51 999 888 777
+                        </button>
+                        <button type="button" class="btn-outline action-btn" data-msg="Abriendo canal de audio rápido para coordinar entrega...">
+                            🎙️ Enviar Nota de Voz de Coordinación
+                        </button>
+                        <button type="button" class="btn-outline action-btn" data-msg="Correo copiado: coordinacion@reusahogar.edu.pe">
+                            ✉️ Correo Rápido: coordinacion@reusahogar.edu.pe
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SEGMENTO 2: HOGARES Y ACTIVIDAD COMUNITARIA
+             ========================================================= -->
+        <section id="segmento-2" class="segment-card" aria-labelledby="seg2-title">
+            <div class="segment-header">
+                <span class="badge">Segmento 2 • Hogares y Comunidad</span>
+                <h2 id="seg2-title">Gestión de Objetos, Requisitos y Transporte</h2>
+                <p>Todo lo que tu familia necesita saber antes de donar o solicitar un artículo: costos claros, medidas exactas y estado real del repositorio.</p>
+            </div>
+
+            <!-- Requisitos y Costos -->
+            <div class="requirements-banner">
+                <div>
+                    <h3>Requisitos y Documentos</h3>
+                    <p><strong>Para donar:</strong> Solo DNI o Carné Universitario vigente y foto del artículo limpio.</p>
+                    <p><strong>Para recibir:</strong> Registro vecinal simple (recibo de luz/agua o constancia estudiantil).</p>
+                </div>
+                <div class="cost-box">
+                    <h3>Costos Transparentes</h3>
+                    <p class="price-tag">S/ 0.00 (Gratuito)</p>
+                    <p>El intercambio comunitario no tiene costo. Solo si solicitas flete puerta a puerta se aplica tarifa social solidaria.</p>
+                </div>
+            </div>
+
+            <!-- Filtro del Repositorio -->
+            <div class="filter-bar" role="region" aria-label="Filtrar artículos del repositorio">
+                <span class="filter-label">Filtrar repositorio por estado:</span>
+                <div class="filter-buttons">
+                    <button type="button" class="btn-filter active" data-filter="todos">Todos (3)</button>
+                    <button type="button" class="btn-filter" data-filter="disponible">Disponible Ahora</button>
+                    <button type="button" class="btn-filter" data-filter="revision">En Revisión / Limpieza</button>
+                </div>
+            </div>
+
+            <!-- Tarjetas del Repositorio con Dimensiones Precisas y Transporte -->
+            <div class="repo-grid" id="repo-list">
+                <!-- Ítem 1 -->
+                <article class="repo-item" data-status="disponible">
+                    <div class="status-pill status-ok">● Disponible en Repositorio</div>
+                    <h3>Escritorio de Estudio de Madera</h3>
+                    <ul class="specs-list">
+                        <li><strong>Dimensiones exactas:</strong> 120 cm (ancho) × 60 cm (profundidad) × 75 cm (alto).</li>
+                        <li><strong>Peso aproximado:</strong> 18 kg (tablero desmontable).</li>
+                        <li><strong>Sugerencia de transporte:</strong> Cabe en auto sedán con asientos traseros abatidos o taxi hatchback.</li>
+                    </ul>
+                    <button type="button" class="btn-primary action-btn" data-msg="Reserva iniciada para: Escritorio de Estudio. Revisa tu correo.">
+                        Solicitar este Artículo
+                    </button>
+                </article>
+
+                <!-- Ítem 2 -->
+                <article class="repo-item" data-status="disponible">
+                    <div class="status-pill status-ok">● Disponible en Repositorio</div>
+                    <h3>Estante Organizador Modular (4 niveles)</h3>
+                    <ul class="specs-list">
+                        <li><strong>Dimensiones exactas:</strong> 80 cm (ancho) × 30 cm (profundidad) × 145 cm (alto).</li>
+                        <li><strong>Peso aproximado:</strong> 11 kg (estructura metálica ligera).</li>
+                        <li><strong>Sugerencia de transporte:</strong> Se entrega desarmado en paquete plano. Puede llevarse en transporte público o auto pequeño.</li>
+                    </ul>
+                    <button type="button" class="btn-primary action-btn" data-msg="Reserva iniciada para: Estante Organizador Modular.">
+                        Solicitar este Artículo
+                    </button>
+                </article>
+
+                <!-- Ítem 3 -->
+                <article class="repo-item" data-status="revision">
+                    <div class="status-pill status-wait">◐ En Desinfección (Listo mañana)</div>
+                    <h3>Silla Ergonómica de Oficina</h3>
+                    <ul class="specs-list">
+                        <li><strong>Dimensiones exactas:</strong> 62 cm (ancho) × 60 cm (profundidad) × 95-105 cm (alto).</li>
+                        <li><strong>Peso aproximado:</strong> 12.5 kg.</li>
+                        <li><strong>Sugerencia de transporte:</strong> Cabe en maletera amplia o asiento trasero de auto estándar sin desarmar.</li>
+                    </ul>
+                    <button type="button" class="btn-outline action-btn" data-msg="Te avisaremos apenas termine la desinfección de la Silla Ergonómica.">
+                        Notificarme al estar lista
+                    </button>
+                </article>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SEGMENTO 3: VISIÓN REDUCIDA Y LECTURA CLARA (CONFIANZA)
+             ========================================================= -->
+        <section id="segmento-3" class="segment-card easy-read-section" aria-labelledby="seg3-title">
+            <div class="segment-header">
+                <span class="badge">Segmento 3 • Claridad y Confianza</span>
+                <h2 id="seg3-title">Información Sencilla y Seguridad de tus Datos</h2>
+                <p>Explicaciones directas, sin palabras difíciles ni tecnicismos médicos o legales que confundan. Aquí sabes exactamente qué pasa con tu información.</p>
+            </div>
+
+            <div class="grid-2">
+                <!-- Lectura Sencilla -->
+                <div class="info-box clear-card">
+                    <h3>¿Cómo funciona? (En 3 pasos simples)</h3>
+                    <ol class="simple-steps">
+                        <li><strong>1. Eliges:</strong> Miras las fotos reales y el tamaño del mueble.</li>
+                        <li><strong>2. Confirmas:</strong> Nos escribes o llamas para separar tu turno.</li>
+                        <li><strong>3. Recoges:</strong> Vas al punto acordado con tu documento y te lo llevas.</li>
+                    </ol>
+                    <p class="note-plain"><strong>Nota sobre higiene:</strong> Todos los objetos se limpian con agua y jabón desinfectante común antes de entregarse. Sin químicos fuertes ni procesos complicados.</p>
+                </div>
+
+                <!-- Transparencia y Confianza sobre los Datos -->
+                <div class="info-box clear-card">
+                    <h3>Tus Datos Están Seguros (Sin Letra Chica)</h3>
+                    <ul class="trust-list">
+                        <li><strong>¿Qué pedimos?</strong> Solo tu nombre, teléfono y documento de identidad para evitar que una misma persona acapare todos los muebles.</li>
+                        <li><strong>¿Quién ve tus datos?</strong> Únicamente el equipo universitario coordinador. Nunca vendemos ni compartimos tu número con empresas.</li>
+                        <li><strong>¿Cuándo se borran?</strong> Una vez que entregas o recibes el objeto, puedes pedir que borremos tu registro con un solo botón.</li>
+                    </ul>
+                    <button type="button" class="btn-primary action-btn" data-msg="Compromiso de privacidad confirmado. Tus datos nunca salen de la universidad.">
+                        Entendido, me siento seguro
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p><strong>REUSA HOGAR</strong> — Proyecto Universitario de Impacto Social y Accesibilidad.</p>
+            <p>Comprometidos con el diseño universal y la economía circular comunitaria.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Nativo para Accesibilidad, Filtros y Respuesta Visual -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const body = document.body;
+            const toast = document.getElementById('feedback-toast');
+            let toastTimeout;
+
+            // Función para mostrar respuesta visual (Toast)
+            function showFeedback(message) {
+                toast.textContent = message;
+                toast.hidden = false;
+                toast.classList.add('show');
+                
+                clearTimeout(toastTimeout);
+                toastTimeout = setTimeout(() => {
+                    toast.classList.remove('show');
+                    setTimeout(() => { toast.hidden = true; }, 300);
+                }, 3500);
+            }
+
+            // 1. Botón Agrandar Letra (A+)
+            const btnFont = document.getElementById('btn-font-size');
+            btnFont.addEventListener('click', () => {
+                const isLarge = body.classList.toggle('large-text');
+                btnFont.setAttribute('aria-pressed', isLarge);
+                btnFont.classList.toggle('active-toggle', isLarge);
+                showFeedback(isLarge ? 'Tamaño de letra aumentado (Modo Lectura Cómoda).' : 'Tamaño de letra restablecido.');
+            });
+
+            // 2. Botón Alto Contraste
+            const btnContrast = document.getElementById('btn-high-contrast');
+            btnContrast.addEventListener('click', () => {
+                const isHighContrast = body.classList.toggle('high-contrast');
+                btnContrast.setAttribute('aria-pressed', isHighContrast);
+                btnContrast.classList.toggle('active-toggle', isHighContrast);
+                showFeedback(isHighContrast ? 'Modo Alto Contraste activado.' : 'Colores estándar restablecidos.');
+            });
+
+            // 3. Filtros del Segmento 2
+            const filterButtons = document.querySelectorAll('.btn-filter');
+            const repoItems = document.querySelectorAll('.repo-item');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Actualizar estado activo de botones
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    button.classList.add('active');
+
+                    const filterValue = button.getAttribute('data-filter');
+                    let visibleCount = 0;
+
+                    repoItems.forEach(item => {
+                        if (filterValue === 'todos' || item.getAttribute('data-status') === filterValue) {
+                            item.style.display = 'flex';
+                            visibleCount++;
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+
+                    showFeedback(`Mostrando ${visibleCount} artículo(s) en el repositorio.`);
+                });
+            });
+
+            // 4. Respuesta visual en botones de acción
+            const actionButtons = document.querySelectorAll('.action-btn');
+            actionButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const customMsg = btn.getAttribute('data-msg') || 'Acción realizada correctamente.';
+                    showFeedback(customMsg);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
